@@ -3,49 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agromascote Pet Shop | Parque Jambeiro</title>
+    <title>Agromascote Pet Shop | Parque Jambeiro Campinas</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdn.jsdelivr.net/npm/lucide-static@0.321.0/font/lucide.min.css" rel="stylesheet">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        body { scroll-behavior: smooth; }
+    </style>
 </head>
-<body class="bg-slate-50 font-sans">
-    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-100 shadow-sm p-4">
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <nav class="fixed w-full glass z-50 border-b border-slate-100 p-4">
         <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <h1 class="font-black text-xl text-blue-600">AGROMASCOTE <span class="text-slate-800">PET</span></h1>
-            <a href="https://wa.me/551932762910" class="bg-green-500 text-white px-4 py-2 rounded-full font-bold text-sm">Agendar: (19) 3276-2910</a>
+            <h1 class="font-black text-xl text-blue-600 tracking-tighter">AGROMASCOTE <span class="text-slate-800">PET</span></h1>
+            <a href="https://wa.me/551932762910" class="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full font-bold text-sm transition-all transform hover:scale-105 shadow-md">
+                WhatsApp
+            </a>
         </div>
     </nav>
 
-    <section class="pt-32 pb-20 px-4 text-center">
-        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">4.7 no Google Maps</span>
-        <h2 class="text-4xl md:text-6xl font-black mt-6 mb-6 leading-tight">Cuidado real para seu Pet no <br><span class="text-blue-600">Parque Jambeiro.</span></h2>
-        <p class="text-slate-600 max-w-xl mx-auto mb-8">Banho, tosa, rações e medicamentos com o melhor atendimento de Campinas.</p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center font-bold">
-            <a href="https://wa.me/551932762910" class="bg-blue-600 text-white px-8 py-4 rounded-2xl shadow-lg">Ver Preços de Banho</a>
-            <div class="flex items-center gap-2 px-6 py-4 border border-slate-200 rounded-2xl bg-white text-sm">
-                <span>📍 Fácil Estacionamento</span>
+    <section class="pt-32 pb-20 px-4 text-center bg-gradient-to-b from-blue-50 to-slate-50">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">⭐ 4.7 no Google Maps</span>
+            <h2 class="text-4xl md:text-7xl font-black mt-6 mb-6 leading-tight text-slate-900">O melhor para seu Pet no <span class="text-blue-600">Jambeiro.</span></h2>
+            <p class="text-slate-600 text-lg md:text-xl mb-10 leading-relaxed">Banho, tosa, rações e farmácia veterinária com atendimento especializado e fácil estacionamento.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/551932762910" class="bg-blue-600 text-white px-10 py-5 rounded-2xl font-bold text-lg shadow-xl shadow-blue-200 hover:bg-blue-700 transition-all">Agendar Banho e Tosa</a>
+                <a href="#localizacao" class="bg-white border-2 border-slate-200 text-slate-700 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-slate-50 transition-all">Ver Localização</a>
             </div>
         </div>
     </section>
 
-    <section class="bg-slate-900 text-white py-16 px-4 rounded-[2rem] mx-4 mb-10">
-        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-10">
-            <div>
-                <h3 class="text-2xl font-bold mb-4 italic text-blue-400">"Atendimento excelente e bons preços."</h3>
-                <p class="text-slate-400 mb-6 font-bold underline">Endereço:</p>
-                <p class="text-slate-200">R. Manoel Soares Pinto, 55 - Parque Jambeiro, Campinas - SP</p>
+    <section class="py-20 px-4 max-w-7xl mx-auto" id="servicos">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-black text-slate-900">Tudo o que seu Pet precisa</h3>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="bg-blue-100 w-12 h-12 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                    <i class="lucide-scissors"></i>
+                </div>
+                <h4 class="text-xl font-extrabold mb-3">Banho e Tosa</h4>
+                <p class="text-slate-500">Equipe treinada para todas as raças com produtos de alta qualidade.</p>
             </div>
-            <div>
-                <p class="font-bold mb-2">Horário de Funcionamento:</p>
-                <ul class="text-slate-400 space-y-1">
-                    <li>Seg à Sex: 08:00 às 18:20</li>
-                    <li>Sáb: 08:00 às 15:00</li>
-                    <li>Dom: 08:00 às 12:30</li>
-                </ul>
+            <div class="bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-md transition text-blue-600">
+                <div class="bg-blue-100 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+                    <i class="lucide-shopping-bag text-blue-600"></i>
+                </div>
+                <h4 class="text-xl font-extrabold mb-3 text-slate-900">Rações Premium</h4>
+                <p class="text-slate-500">As melhores marcas do mercado para uma nutrição completa.</p>
+            </div>
+            <div class="bg-white p-8 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="bg-blue-100 w-12 h-12 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                    <i class="lucide-pill"></i>
+                </div>
+                <h4 class="text-xl font-extrabold mb-3 text-slate-900">Medicamentos</h4>
+                <p class="text-slate-500">Farmácia completa para a saúde e bem-estar do seu melhor amigo.</p>
             </div>
         </div>
     </section>
+
+    <section class="py-20 bg-blue-600 text-white px-4 rounded-[3rem] mx-4 mb-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-3xl font-black mb-12 uppercase tracking-tight">O que dizem nossos clientes</h3>
+            <div class="grid md:grid-cols-2 gap-8 italic">
+                <div class="bg-blue-700/50 p-8 rounded-3xl">
+                    <p class="mb-4">"Atendimento excelente, bons preços e uma variedade grande de todos os produtos."</p>
+                    <span class="font-bold not-italic">— Cliente via Google Maps</span>
+                </div>
+                <div class="bg-blue-700/50 p-8 rounded-3xl">
+                    <p class="mb-4">"Ótimo lugar e onde encontro tudo que preciso para pets com fácil estacionamento."</p>
+                    <span class="font-bold not-italic">— Cliente via Google Maps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 px-4 max-w-7xl mx-auto" id="localizacao">
+        <div class="bg-white rounded-[3rem] p-8 md:p-16 shadow-2xl border border-slate-100 grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-3xl font-black mb-8">Onde Estamos</h3>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <i class="lucide-map-pin text-blue-600"></i>
+                        <p class="font-medium text-slate-600 text-lg leading-relaxed">
+                            R. Manoel Soares Pinto, 55 <br>
+                            Parque Jambeiro, Campinas - SP <br>
+                            CEP: 13042-610
+                        </p>
+                    </div>
+                    <div class="flex gap-4 border-t border-slate-100 pt-6">
+                        <i class="lucide-clock text-blue-600"></i>
+                        <div class="text-slate-600">
+                            <p class="font-bold mb-2">Horários:</p>
+                            <p>Seg à Sex: 08:00 às 18:20</p>
+                            <p>Sáb: 08:00 às 15:00</p>
+                            <p>Dom: 08:00 às 12:30</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-3xl overflow-hidden min-h-[300px] bg-slate-200 relative shadow-inner">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.301383827138!2d-47.0427300257322!3d-22.93909453896574!2m3!1f0!2f0!3f0!3m2!1i1024!2i1024!4f13.1!3m3!1m2!1s0x94c8ccc7ef65001b%3A0xe8ace1ac6a0efe0c!2sR.%20Manoel%20Soares%20Pinto%2C%2055%20-%20Parque%20Jambeiro%2C%20Campinas%20-%20SP%2C%2013042-610!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-slate-400 text-sm">
+        <p>© 2026 Agromascote Pet Shop. Todos os direitos reservados.</p>
+        <p class="mt-2">Desenvolvido para Performance e SEO Local.</p>
+    </footer>
+
 </body>
 </html>
-           
 
 
